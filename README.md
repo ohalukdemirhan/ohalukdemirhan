@@ -49,102 +49,102 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 <td valign="top"><img src="https://github.com/flutter.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/flutter/flutter"><b>flutter/flutter</b></a><br>
 <sub>181.7k stars · 31.5k forks</sub></td>
 <td>
-<code>open</code> <a href="https://github.com/flutter/flutter/pull/198853">#198853</a> [tool] Capitalize Gradle variant names with Locale.ROOT<br>
-<code>open</code> <a href="https://github.com/flutter/flutter/pull/198851">#198851</a> [tool] Explain the macOS codesign failure for a PRODUCT_NAME with accented letters<br>
-<code>open</code> <a href="https://github.com/flutter/flutter/pull/198845">#198845</a> [tool] Match an iOS device name with non-ASCII letters to its mDNS host name
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/flutter/flutter/pull/198853">#198853</a> [tool] Capitalize Gradle variant names with Locale.ROOT<br>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/flutter/flutter/pull/198851">#198851</a> [tool] Explain the macOS codesign failure for a PRODUCT_NAME with accented letters<br>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/flutter/flutter/pull/198845">#198845</a> [tool] Match an iOS device name with non-ASCII letters to its mDNS host name
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/react.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/react/react-native"><b>react/react-native</b></a><br>
 <sub>127.2k stars · 25.5k forks</sub></td>
 <td>
-<code>open</code> <a href="https://github.com/react/react-native/pull/61037">#61037</a> Capitalize native event names with Locale.ROOT on Android
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/react/react-native/pull/61037">#61037</a> Capitalize native event names with Locale.ROOT on Android
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/supabase.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/supabase/supabase"><b>supabase/supabase</b></a><br>
 <sub>116.2k stars · 14.8k forks</sub></td>
 <td>
-<code>open</code> <a href="https://github.com/supabase/supabase/pull/55395">#55395</a> fix(studio): fold SQL identifiers without the browser locale in the SQL editor
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/supabase/supabase/pull/55395">#55395</a> fix(studio): fold SQL identifiers without the browser locale in the SQL editor
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/moby.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/moby/moby"><b>moby/moby</b></a><br>
 <sub>72.4k stars · 19.3k forks</sub></td>
 <td>
-<code>open</code> <a href="https://github.com/moby/moby/pull/54461">#54461</a> daemon/libnetwork: resolver: don't relay EDNS cookies
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/moby/moby/pull/54461">#54461</a> daemon/libnetwork: resolver: don't relay EDNS cookies
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/fastlane.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/fastlane/fastlane"><b>fastlane/fastlane</b></a><br>
 <sub>42.7k stars · 6.1k forks</sub></td>
 <td>
-<code>merged</code> <a href="https://github.com/fastlane/fastlane/pull/30904">#30904</a> [pilot] compose decomposed accents in the changelog before sending it<br>
-<code>open</code> <a href="https://github.com/fastlane/fastlane/pull/30918">#30918</a> [deliver] let sync_screenshots retry a screenshot whose upload failed<br>
-<code>open</code> <a href="https://github.com/fastlane/fastlane/pull/30917">#30917</a> [spaceship] read a profile's expiry date as a Time from the Xcode API
+<img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30904">#30904</a> [pilot] compose decomposed accents in the changelog before sending it<br>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30918">#30918</a> [deliver] let sync_screenshots retry a screenshot whose upload failed<br>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30917">#30917</a> [spaceship] read a profile's expiry date as a Time from the Xcode API
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/realm.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/realm/SwiftLint"><b>realm/SwiftLint</b></a><br>
 <sub>19.8k stars · 2.4k forks</sub></td>
 <td>
-<code>open</code> <a href="https://github.com/realm/SwiftLint/pull/7024">#7024</a> Don't ask identifier names in scripts without case to start lowercase
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/realm/SwiftLint/pull/7024">#7024</a> Don't ask identifier names in scripts without case to start lowercase
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/ionic-team.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/ionic-team/capacitor"><b>ionic-team/capacitor</b></a><br>
 <sub>17.3k stars · 1.4k forks</sub></td>
 <td>
-<code>open</code> <a href="https://github.com/ionic-team/capacitor/pull/8815">#8815</a> fix(ios): keep the Expires date of a cookie when splitting Set-Cookie
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/ionic-team/capacitor/pull/8815">#8815</a> fix(ios): keep the Expires date of a cookie when splitting Set-Cookie
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/rorkai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI"><b>rorkai/App-Store-Connect-CLI</b></a><br>
 <sub>8.7k stars · 760 forks</sub></td>
 <td>
-<code>merged</code> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5232">#5232</a> feat(validate): report listing languages missing from the --ipa binary
+<img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5232">#5232</a> feat(validate): report listing languages missing from the --ipa binary
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/espeak-ng.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/espeak-ng/espeak-ng"><b>espeak-ng/espeak-ng</b></a><br>
 <sub>7.1k stars · 1.4k forks</sub></td>
 <td>
-<code>open</code> <a href="https://github.com/espeak-ng/espeak-ng/pull/2847">#2847</a> tr: put the stress of sıfır, dokuz and common exceptions on the right syllable
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/espeak-ng/espeak-ng/pull/2847">#2847</a> tr: put the stress of sıfır, dokuz and common exceptions on the right syllable
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/meta.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/meta/facebook-android-sdk"><b>meta/facebook-android-sdk</b></a><br>
 <sub>6.5k stars · 3.7k forks</sub></td>
 <td>
-<code>open</code> <a href="https://github.com/meta/facebook-android-sdk/pull/1424">#1424</a> Lowercase user data with Locale.ROOT before hashing
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/meta/facebook-android-sdk/pull/1424">#1424</a> Lowercase user data with Locale.ROOT before hashing
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/CamDavidsonPilon.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/CamDavidsonPilon/lifelines"><b>CamDavidsonPilon/lifelines</b></a><br>
 <sub>2.6k stars · 613 forks</sub></td>
 <td>
-<code>open</code> <a href="https://github.com/CamDavidsonPilon/lifelines/pull/1757">#1757</a> AalenJohansenFitter: handle tied event times exactly instead of jittering them
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/CamDavidsonPilon/lifelines/pull/1757">#1757</a> AalenJohansenFitter: handle tied event times exactly instead of jittering them
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/firebase.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/firebase/firebase-android-sdk"><b>firebase/firebase-android-sdk</b></a><br>
 <sub>2.6k stars · 742 forks</sub></td>
 <td>
-<code>open</code> <a href="https://github.com/firebase/firebase-android-sdk/pull/8941">#8941</a> fix(appdistribution-gradle): name the upload task with Locale.ROOT
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/firebase/firebase-android-sdk/pull/8941">#8941</a> fix(appdistribution-gradle): name the upload task with Locale.ROOT
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/rorkai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/rorkai/app-store-connect-cli-skills"><b>rorkai/app-store-connect-cli-skills</b></a><br>
 <sub>1.2k stars · 74 forks</sub></td>
 <td>
-<code>merged</code> <a href="https://github.com/rorkai/app-store-connect-cli-skills/pull/80">#80</a> feat(skills): add asc-in-app-events
+<img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/rorkai/app-store-connect-cli-skills/pull/80">#80</a> feat(skills): add asc-in-app-events
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/bachmannpatrick.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/bachmannpatrick/CLVTools"><b>bachmannpatrick/CLVTools</b></a><br>
 <sub>62 stars · 16 forks</sub></td>
 <td>
-<code>open</code> <a href="https://github.com/bachmannpatrick/CLVTools/pull/305">#305</a> Docs: alpha (and GGom/NBD beta) are rate parameters of the Gamma
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/bachmannpatrick/CLVTools/pull/305">#305</a> Docs: alpha (and GGom/NBD beta) are rate parameters of the Gamma
 </td>
 </tr>
 </table>
