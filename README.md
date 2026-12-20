@@ -39,8 +39,8 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 
 ## Open source
 
-- [datagrade](https://github.com/ohalukdemirhan/datagrade): scored data quality assessment for R, from my MSc dissertation.
-- [renewal](https://github.com/The-Commercium/renewal): retention, lifetime and conversion statistics for subscriptions, in R, Python and TypeScript.
+- **[datagrade](https://CRAN.R-project.org/package=datagrade)** <a href="https://CRAN.R-project.org/package=datagrade"><img src="https://www.r-pkg.org/badges/version/datagrade" alt="CRAN version" align="top"></a>: scored data quality assessment for R, from my MSc dissertation. [Source](https://github.com/ohalukdemirhan/datagrade) · [Docs](https://ohalukdemirhan.github.io/datagrade/)
+- **[renewal](https://github.com/The-Commercium/renewal)**: retention, lifetime and conversion statistics for subscriptions, in R, Python and TypeScript.
 
 ## Contributions to other projects
 
@@ -152,6 +152,9 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 
 ## Recent writing
 
+- [The Enterprise Challenge, night one: notes from the Winter Welcome](https://halukdemirhan.com/writing/enterprise-challenge-first-impressions/)
 - [Data quality on the ISO/IEC 25012 model, without a data dictionary](https://halukdemirhan.com/writing/data-quality-without-a-data-dictionary/)
-- [Why I believe the permanent underclass is coming](https://halukdemirhan.com/writing/permanent-underclass/)
-- [Three Seals: Dojo Duel, and what one person made](https://halukdemirhan.com/writing/three-seals-dojo-duel/)
+- [A pure Dart ephemeris for Flutter: where the planets are, without the Swiss Ephemeris](https://halukdemirhan.com/writing/pure-dart-ephemeris/)
+- [The permanent underclass: why I believe it is coming](https://halukdemirhan.com/writing/permanent-underclass/)
+
+More at [halukdemirhan.com](https://halukdemirhan.com/#writing).
