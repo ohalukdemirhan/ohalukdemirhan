@@ -6,10 +6,36 @@ Founder of [Commercium](https://thecommercium.com), an independent app studio in
 
 ## Apps
 
-- [369 Zone](https://369.zone): a daily 3-6-9 writing ritual that keeps one intention in front of you.
-- [SlideForge](https://slideforge.cloud): type a topic, get a finished, designed presentation.
-- [Sebak](https://sebakapp.com): a few verses of the Quran each day, heard, understood and recited aloud.
-- [Three Seal](https://threeseal.com): an element card duel in a night temple, fought by karate animals.
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>369 Zone</b><br>
+A daily 3-6-9 writing ritual that keeps one intention in front of you.<br><br>
+<a href="https://apps.apple.com/app/id6766279258?pt=128734729&amp;ct=github-profile&amp;mt=8"><img src="assets/app-store-badge.svg" height="40" alt="Download on the App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.commercium.tesla&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dprofile"><img src="assets/google-play-badge.png" height="40" alt="Get it on Google Play"></a>
+</td>
+<td width="50%" valign="top">
+<b>SlideForge</b><br>
+Type a topic, get a finished, designed presentation.<br><br>
+<a href="https://apps.apple.com/app/id6761639814?pt=128734729&amp;ct=github-profile&amp;mt=8"><img src="assets/app-store-badge.svg" height="40" alt="Download on the App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.commercium.slideforge&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dprofile"><img src="assets/google-play-badge.png" height="40" alt="Get it on Google Play"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Sebak</b><br>
+A few verses of the Quran each day, heard, understood and recited aloud.<br><br>
+<a href="https://apps.apple.com/app/id6819088472?pt=128734729&amp;ct=github-profile&amp;mt=8"><img src="assets/app-store-badge.svg" height="40" alt="Download on the App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.commercium.sebak&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dprofile"><img src="assets/google-play-badge.png" height="40" alt="Get it on Google Play"></a>
+</td>
+<td width="50%" valign="top">
+<b>Three Seal</b><br>
+An element card duel in a night temple, fought by karate animals.<br><br>
+<a href="https://apps.apple.com/app/id6809594603?pt=128734729&amp;ct=github-profile&amp;mt=8"><img src="assets/app-store-badge.svg" height="40" alt="Download on the App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.commercium.sensei&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dprofile"><img src="assets/google-play-badge.png" height="40" alt="Get it on Google Play"></a>
+</td>
+</tr>
+</table>
 
 ## Open source
 
