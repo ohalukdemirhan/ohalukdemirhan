@@ -152,9 +152,9 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 
 ## Recent writing
 
+- [The new solopreneurs, and the race to the first one-person unicorn](https://halukdemirhan.com/writing/solopreneurs-and-the-first-solo-unicorn/)
 - [The Enterprise Challenge, night one: notes from the Winter Welcome](https://halukdemirhan.com/writing/enterprise-challenge-first-impressions/)
 - [Data quality on the ISO/IEC 25012 model, without a data dictionary](https://halukdemirhan.com/writing/data-quality-without-a-data-dictionary/)
 - [A pure Dart ephemeris for Flutter: where the planets are, without the Swiss Ephemeris](https://halukdemirhan.com/writing/pure-dart-ephemeris/)
-- [The permanent underclass: why I believe it is coming](https://halukdemirhan.com/writing/permanent-underclass/)
 
 More at [halukdemirhan.com](https://halukdemirhan.com/#writing).
