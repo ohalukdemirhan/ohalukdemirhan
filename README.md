@@ -10,41 +10,33 @@ Founder of [Commercium](https://thecommercium.com), an independent app studio in
 <tr>
 <td width="50%" valign="top">
 <b>369 Zone</b><br>
-A daily 3-6-9 writing ritual that keeps one intention in front of you.
+A daily 3-6-9 writing ritual<br>
+that keeps one intention in front of you.<br><br>
+<a href="https://apps.apple.com/app/id6766279258?pt=128734729&amp;ct=github-profile&amp;mt=8"><img src="assets/app-store-badge.svg" height="40" alt="Download on the App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.commercium.tesla&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dprofile"><img src="assets/google-play-badge.png" height="40" alt="Get it on Google Play"></a>
 </td>
 <td width="50%" valign="top">
 <b>SlideForge</b><br>
-Type a topic, get a finished, designed presentation.
-</td>
-</tr>
-<tr>
-<td width="50%">
-<a href="https://apps.apple.com/app/id6766279258?pt=128734729&amp;ct=github-profile&amp;mt=8"><img src="assets/app-store-badge.svg" height="40" alt="Download 369 Zone on the App Store"></a>
-<a href="https://play.google.com/store/apps/details?id=com.commercium.tesla&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dprofile"><img src="assets/google-play-badge.png" height="40" alt="Get 369 Zone on Google Play"></a>
-</td>
-<td width="50%">
-<a href="https://apps.apple.com/app/id6761639814?pt=128734729&amp;ct=github-profile&amp;mt=8"><img src="assets/app-store-badge.svg" height="40" alt="Download SlideForge on the App Store"></a>
-<a href="https://play.google.com/store/apps/details?id=com.commercium.slideforge&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dprofile"><img src="assets/google-play-badge.png" height="40" alt="Get SlideForge on Google Play"></a>
+Type a topic,<br>
+get a finished, designed presentation.<br><br>
+<a href="https://apps.apple.com/app/id6761639814?pt=128734729&amp;ct=github-profile&amp;mt=8"><img src="assets/app-store-badge.svg" height="40" alt="Download on the App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.commercium.slideforge&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dprofile"><img src="assets/google-play-badge.png" height="40" alt="Get it on Google Play"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <b>Sebak</b><br>
-A few verses of the Quran each day, heard, understood and recited aloud.
+A few verses of the Quran each day,<br>
+heard, understood and recited aloud.<br><br>
+<a href="https://apps.apple.com/app/id6819088472?pt=128734729&amp;ct=github-profile&amp;mt=8"><img src="assets/app-store-badge.svg" height="40" alt="Download on the App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.commercium.sebak&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dprofile"><img src="assets/google-play-badge.png" height="40" alt="Get it on Google Play"></a>
 </td>
 <td width="50%" valign="top">
 <b>Three Seal</b><br>
-An element card duel in a night temple, fought by karate animals.
-</td>
-</tr>
-<tr>
-<td width="50%">
-<a href="https://apps.apple.com/app/id6819088472?pt=128734729&amp;ct=github-profile&amp;mt=8"><img src="assets/app-store-badge.svg" height="40" alt="Download Sebak on the App Store"></a>
-<a href="https://play.google.com/store/apps/details?id=com.commercium.sebak&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dprofile"><img src="assets/google-play-badge.png" height="40" alt="Get Sebak on Google Play"></a>
-</td>
-<td width="50%">
-<a href="https://apps.apple.com/app/id6809594603?pt=128734729&amp;ct=github-profile&amp;mt=8"><img src="assets/app-store-badge.svg" height="40" alt="Download Three Seal on the App Store"></a>
-<a href="https://play.google.com/store/apps/details?id=com.commercium.sensei&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dprofile"><img src="assets/google-play-badge.png" height="40" alt="Get Three Seal on Google Play"></a>
+An element card duel in a night temple,<br>
+fought by karate animals.<br><br>
+<a href="https://apps.apple.com/app/id6809594603?pt=128734729&amp;ct=github-profile&amp;mt=8"><img src="assets/app-store-badge.svg" height="40" alt="Download on the App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.commercium.sensei&amp;referrer=utm_source%3Dgithub%26utm_medium%3Dprofile"><img src="assets/google-play-badge.png" height="40" alt="Get it on Google Play"></a>
 </td>
 </tr>
 </table>
@@ -114,7 +106,8 @@ An element card duel in a night temple, fought by karate animals.
 <td valign="top"><img src="https://github.com/rorkai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI"><b>rorkai/App-Store-Connect-CLI</b></a><br>
 <sub>8.7k stars · 760 forks</sub></td>
 <td>
-<img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5232">#5232</a> feat(validate): report listing languages missing from the --ipa binary
+<img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5232">#5232</a> feat(validate): report listing languages missing from the --ipa binary<br>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5643">#5643</a> feat(validate): warn when subscriptions share a promotional image
 </td>
 </tr>
 <tr>
