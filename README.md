@@ -50,7 +50,7 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 <sub>181.7k stars · 31.5k forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/flutter/flutter/pull/198853">#198853</a> [tool] Capitalize Gradle variant names with Locale.ROOT<br>
-<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/flutter/flutter/pull/198851">#198851</a> [tool] Explain the macOS codesign failure for a PRODUCT_NAME with accented letters<br>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/flutter/flutter/pull/198851">#198851</a> [tool] Explain the macOS codesign failure for an executable name with decomposable characters<br>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/flutter/flutter/pull/198845">#198845</a> [tool] Match an iOS device name with non-ASCII letters to its mDNS host name
 </td>
 </tr>
@@ -80,8 +80,8 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 <sub>42.7k stars · 6.1k forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30904">#30904</a> [pilot] compose decomposed accents in the changelog before sending it<br>
-<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30918">#30918</a> [deliver] let sync_screenshots retry a screenshot whose upload failed<br>
-<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30917">#30917</a> [spaceship] read a profile's expiry date as a Time from the Xcode API
+<img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30917">#30917</a> [spaceship] read a profile's expiry date as a Time from the Xcode API<br>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30918">#30918</a> [deliver] let sync_screenshots retry a screenshot whose upload failed
 </td>
 </tr>
 <tr>
@@ -100,10 +100,10 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/rorkai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI"><b>rorkai/App-Store-Connect-CLI</b></a><br>
-<sub>8.7k stars · 760 forks</sub></td>
+<sub>8.7k stars · 767 forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5232">#5232</a> feat(validate): report listing languages missing from the --ipa binary<br>
-<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5643">#5643</a> feat(validate): warn when subscriptions share a promotional image
+<img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5643">#5643</a> feat(validate): warn when subscriptions share a promotional image
 </td>
 </tr>
 <tr>
