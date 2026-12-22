@@ -81,7 +81,7 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 <td>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30904">#30904</a> [pilot] compose decomposed accents in the changelog before sending it<br>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30917">#30917</a> [spaceship] read a profile's expiry date as a Time from the Xcode API<br>
-<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30918">#30918</a> [deliver] let sync_screenshots retry a screenshot whose upload failed
+<img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30918">#30918</a> [deliver] let sync_screenshots retry a screenshot whose upload failed
 </td>
 </tr>
 <tr>
