@@ -39,7 +39,7 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 
 ## Open source
 
-- **[datagrade](https://CRAN.R-project.org/package=datagrade)** <a href="https://CRAN.R-project.org/package=datagrade"><img src="https://www.r-pkg.org/badges/version/datagrade" alt="CRAN version" align="top"></a>: scored data quality assessment for R, from my MSc dissertation. [Source](https://github.com/ohalukdemirhan/datagrade) · [Docs](https://ohalukdemirhan.github.io/datagrade/)
+- **[datagrade](https://CRAN.R-project.org/package=datagrade)** <a href="https://CRAN.R-project.org/package=datagrade"><img src="https://www.r-pkg.org/badges/version/datagrade" alt="CRAN version" align="top"></a> <a href="https://pypi.org/project/pydatagrade/"><img src="https://img.shields.io/pypi/v/pydatagrade?label=PyPI" alt="PyPI version" align="top"></a>: scored data quality assessment for R and Python, from my MSc dissertation. [Source](https://github.com/ohalukdemirhan/datagrade) · [Docs](https://ohalukdemirhan.github.io/datagrade/)
 - **[renewal](https://github.com/The-Commercium/renewal)**: retention, lifetime and conversion statistics for subscriptions, in R, Python and TypeScript.
 
 ## Contributions to other projects
