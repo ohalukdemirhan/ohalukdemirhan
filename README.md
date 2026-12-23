@@ -39,7 +39,7 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 
 ## Open source
 
-- **[datagrade](https://CRAN.R-project.org/package=datagrade)** <a href="https://CRAN.R-project.org/package=datagrade"><img src="https://www.r-pkg.org/badges/version/datagrade" alt="CRAN version" align="top"></a> <a href="https://pypi.org/project/pydatagrade/"><img src="https://img.shields.io/pypi/v/pydatagrade?label=PyPI" alt="PyPI version" align="top"></a>: scored data quality assessment for R and Python, from my MSc dissertation. [Source](https://github.com/ohalukdemirhan/datagrade) · [Docs](https://ohalukdemirhan.github.io/datagrade/)
+- **[datagrade](https://CRAN.R-project.org/package=datagrade)** <a href="https://CRAN.R-project.org/package=datagrade"><img src="https://www.r-pkg.org/badges/version/datagrade" alt="CRAN version" align="top"></a> <a href="https://pypi.org/project/pydatagrade/"><img src="https://img.shields.io/pypi/v/pydatagrade?label=PyPI" alt="PyPI version" align="top"></a>: scored data quality assessment for R and Python, from my MSc dissertation. [Source](https://github.com/ohalukdemirhan/datagrade) · [Docs](https://ohalukdemirhan.github.io/datagrade/) · Listed in [awesome-datascience](https://github.com/academic/awesome-datascience)
 - **[renewal](https://github.com/The-Commercium/renewal)**: retention, lifetime and conversion statistics for subscriptions, in R, Python and TypeScript.
 
 ## Contributions to other projects
@@ -47,7 +47,7 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 <table>
 <tr>
 <td valign="top"><img src="https://github.com/flutter.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/flutter/flutter"><b>flutter/flutter</b></a><br>
-<sub>181.7k stars · 31.5k forks</sub></td>
+<sub>181.8k stars · 31.5k forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/flutter/flutter/pull/198853">#198853</a> [tool] Capitalize Gradle variant names with Locale.ROOT<br>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/flutter/flutter/pull/198851">#198851</a> [tool] Explain the macOS codesign failure for an executable name with decomposable characters<br>
@@ -63,14 +63,14 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/supabase.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/supabase/supabase"><b>supabase/supabase</b></a><br>
-<sub>116.2k stars · 14.8k forks</sub></td>
+<sub>116.3k stars · 14.8k forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/supabase/supabase/pull/55395">#55395</a> fix(studio): fold SQL identifiers without the browser locale in the SQL editor
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/moby.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/moby/moby"><b>moby/moby</b></a><br>
-<sub>72.4k stars · 19.3k forks</sub></td>
+<sub>72.5k stars · 19.2k forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/moby/moby/pull/54461">#54461</a> daemon/libnetwork: resolver: don't relay EDNS cookies
 </td>
@@ -82,6 +82,13 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30904">#30904</a> [pilot] compose decomposed accents in the changelog before sending it<br>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30917">#30917</a> [spaceship] read a profile's expiry date as a Time from the Xcode API<br>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30918">#30918</a> [deliver] let sync_screenshots retry a screenshot whose upload failed
+</td>
+</tr>
+<tr>
+<td valign="top"><img src="https://github.com/apache.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/apache/skywalking"><b>apache/skywalking</b></a><br>
+<sub>25k stars · 6.6k forks</sub></td>
+<td>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/apache/skywalking/pull/14384">#14384</a> Fix OAL, MAL and Prometheus text failing in a Turkish default locale
 </td>
 </tr>
 <tr>
@@ -100,7 +107,7 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/rorkai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI"><b>rorkai/App-Store-Connect-CLI</b></a><br>
-<sub>8.7k stars · 767 forks</sub></td>
+<sub>8.7k stars · 773 forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5232">#5232</a> feat(validate): report listing languages missing from the --ipa binary<br>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5643">#5643</a> feat(validate): warn when subscriptions share a promotional image
@@ -122,14 +129,14 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/CamDavidsonPilon.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/CamDavidsonPilon/lifelines"><b>CamDavidsonPilon/lifelines</b></a><br>
-<sub>2.6k stars · 613 forks</sub></td>
+<sub>2.6k stars · 614 forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/CamDavidsonPilon/lifelines/pull/1757">#1757</a> AalenJohansenFitter: handle tied event times exactly instead of jittering them
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/firebase.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/firebase/firebase-android-sdk"><b>firebase/firebase-android-sdk</b></a><br>
-<sub>2.6k stars · 742 forks</sub></td>
+<sub>2.6k stars · 743 forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/firebase/firebase-android-sdk/pull/8941">#8941</a> fix(appdistribution-gradle): name the upload task with Locale.ROOT
 </td>
