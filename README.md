@@ -47,7 +47,7 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 <table>
 <tr>
 <td valign="top"><img src="https://github.com/flutter.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/flutter/flutter"><b>flutter/flutter</b></a><br>
-<sub>181.7k stars · 31.5k forks</sub></td>
+<sub>181.8k stars · 31.5k forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/flutter/flutter/pull/198853">#198853</a> [tool] Capitalize Gradle variant names with Locale.ROOT<br>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/flutter/flutter/pull/198851">#198851</a> [tool] Explain the macOS codesign failure for an executable name with decomposable characters<br>
@@ -72,7 +72,7 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 <td valign="top"><img src="https://github.com/moby.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/moby/moby"><b>moby/moby</b></a><br>
 <sub>72.5k stars · 19.2k forks</sub></td>
 <td>
-<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/moby/moby/pull/54461">#54461</a> daemon/libnetwork: resolver: don't relay EDNS cookies
+<img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/moby/moby/pull/54461">#54461</a> daemon/libnetwork: resolver: don't relay EDNS cookies
 </td>
 </tr>
 <tr>
@@ -82,14 +82,15 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30904">#30904</a> [pilot] compose decomposed accents in the changelog before sending it<br>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30917">#30917</a> [spaceship] read a profile's expiry date as a Time from the Xcode API<br>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30918">#30918</a> [deliver] let sync_screenshots retry a screenshot whose upload failed<br>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30931">#30931</a> [commit_version_bump] accept a project whose path has non-ASCII characters<br>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30924">#30924</a> [snapshot] warn when booting the simulator or changing its status bar fails
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/apache.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/apache/skywalking"><b>apache/skywalking</b></a><br>
-<sub>25k stars · 6.6k forks</sub></td>
+<sub>25.1k stars · 6.6k forks</sub></td>
 <td>
-<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/apache/skywalking/pull/14384">#14384</a> Fix the OAP failing to start in a Turkish default locale
+<img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/apache/skywalking/pull/14384">#14384</a> Fix the OAP failing to start in a Turkish default locale
 </td>
 </tr>
 <tr>
@@ -101,15 +102,16 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/ionic-team.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/ionic-team/capacitor"><b>ionic-team/capacitor</b></a><br>
-<sub>17.3k stars · 1.4k forks</sub></td>
+<sub>17.4k stars · 1.4k forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/ionic-team/capacitor/pull/8815">#8815</a> fix(ios): keep the Expires date of a cookie when splitting Set-Cookie<br>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/ionic-team/capacitor/pull/8839">#8839</a> fix(core): delete cookies written by setCookie on web<br>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/ionic-team/capacitor/pull/8836">#8836</a> fix(ios): keep the Expires date of a cookie when splitting Set-Cookie (8.x)
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/rorkai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI"><b>rorkai/App-Store-Connect-CLI</b></a><br>
-<sub>8.7k stars · 774 forks</sub></td>
+<sub>8.7k stars · 776 forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5232">#5232</a> feat(validate): report listing languages missing from the --ipa binary<br>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5643">#5643</a> feat(validate): warn when subscriptions share a promotional image
@@ -138,7 +140,7 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/firebase.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/firebase/firebase-android-sdk"><b>firebase/firebase-android-sdk</b></a><br>
-<sub>2.6k stars · 744 forks</sub></td>
+<sub>2.6k stars · 745 forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/firebase/firebase-android-sdk/pull/8941">#8941</a> fix(appdistribution-gradle): name the upload task with Locale.ROOT
 </td>
