@@ -153,6 +153,13 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 </td>
 </tr>
 <tr>
+<td valign="top"><img src="https://github.com/apache.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/apache/skywalking-java"><b>apache/skywalking-java</b></a><br>
+<sub>927 stars · 700 forks</sub></td>
+<td>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/apache/skywalking-java/pull/860">#860</a> Fix the agent stopping the application in a Turkish default locale
+</td>
+</tr>
+<tr>
 <td valign="top"><img src="https://github.com/bachmannpatrick.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/bachmannpatrick/CLVTools"><b>bachmannpatrick/CLVTools</b></a><br>
 <sub>62 stars · 16 forks</sub></td>
 <td>
