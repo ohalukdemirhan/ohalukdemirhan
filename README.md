@@ -47,7 +47,7 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 <table>
 <tr>
 <td valign="top"><img src="https://github.com/flutter.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/flutter/flutter"><b>flutter/flutter</b></a><br>
-<sub>181.8k stars · 31.5k forks</sub></td>
+<sub>181.9k stars · 31.5k forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/flutter/flutter/pull/198853">#198853</a> [tool] Capitalize Gradle variant names with Locale.ROOT<br>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/flutter/flutter/pull/198851">#198851</a> [tool] Explain the macOS codesign failure for an executable name with decomposable characters<br>
@@ -56,14 +56,14 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/react.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/react/react-native"><b>react/react-native</b></a><br>
-<sub>127.2k stars · 25.5k forks</sub></td>
+<sub>127.3k stars · 25.5k forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/react/react-native/pull/61037">#61037</a> Capitalize native event names with Locale.ROOT on Android
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/supabase.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/supabase/supabase"><b>supabase/supabase</b></a><br>
-<sub>116.3k stars · 14.8k forks</sub></td>
+<sub>116.5k stars · 14.8k forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/supabase/supabase/pull/55395">#55395</a> fix(studio): fold SQL identifiers without the browser locale in the SQL editor
 </td>
@@ -105,13 +105,13 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 <sub>17.4k stars · 1.4k forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/ionic-team/capacitor/pull/8815">#8815</a> fix(ios): keep the Expires date of a cookie when splitting Set-Cookie<br>
-<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/ionic-team/capacitor/pull/8839">#8839</a> fix(core): delete cookies written by setCookie on web<br>
-<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/ionic-team/capacitor/pull/8836">#8836</a> fix(ios): keep the Expires date of a cookie when splitting Set-Cookie (8.x)
+<img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/ionic-team/capacitor/pull/8836">#8836</a> fix(ios): keep the Expires date of a cookie when splitting Set-Cookie (8.x)<br>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/ionic-team/capacitor/pull/8839">#8839</a> fix(core): delete cookies written by setCookie on web
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/rorkai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI"><b>rorkai/App-Store-Connect-CLI</b></a><br>
-<sub>8.7k stars · 776 forks</sub></td>
+<sub>8.7k stars · 779 forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5232">#5232</a> feat(validate): report listing languages missing from the --ipa binary<br>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/5643">#5643</a> feat(validate): warn when subscriptions share a promotional image
@@ -133,30 +133,37 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/CamDavidsonPilon.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/CamDavidsonPilon/lifelines"><b>CamDavidsonPilon/lifelines</b></a><br>
-<sub>2.6k stars · 614 forks</sub></td>
+<sub>2.6k stars · 619 forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/CamDavidsonPilon/lifelines/pull/1757">#1757</a> AalenJohansenFitter: handle tied event times exactly instead of jittering them
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/firebase.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/firebase/firebase-android-sdk"><b>firebase/firebase-android-sdk</b></a><br>
-<sub>2.6k stars · 745 forks</sub></td>
+<sub>2.6k stars · 748 forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/firebase/firebase-android-sdk/pull/8941">#8941</a> fix(appdistribution-gradle): name the upload task with Locale.ROOT
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/rorkai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/rorkai/app-store-connect-cli-skills"><b>rorkai/app-store-connect-cli-skills</b></a><br>
-<sub>1.2k stars · 74 forks</sub></td>
+<sub>1.2k stars · 75 forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/rorkai/app-store-connect-cli-skills/pull/80">#80</a> feat(skills): add asc-in-app-events
 </td>
 </tr>
 <tr>
 <td valign="top"><img src="https://github.com/apache.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/apache/skywalking-java"><b>apache/skywalking-java</b></a><br>
-<sub>927 stars · 700 forks</sub></td>
+<sub>927 stars · 703 forks</sub></td>
 <td>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/apache/skywalking-java/pull/860">#860</a> Fix the agent stopping the application in a Turkish default locale
+</td>
+</tr>
+<tr>
+<td valign="top"><img src="https://github.com/apache.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/apache/skywalking-python"><b>apache/skywalking-python</b></a><br>
+<sub>219 stars · 117 forks</sub></td>
+<td>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/apache/skywalking-python/pull/442">#442</a> fix: keep the psycopg plugins from failing queries and losing rows
 </td>
 </tr>
 <tr>
