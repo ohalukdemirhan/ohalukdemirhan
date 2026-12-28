@@ -82,6 +82,7 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30904">#30904</a> [pilot] compose decomposed accents in the changelog before sending it<br>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30917">#30917</a> [spaceship] read a profile's expiry date as a Time from the Xcode API<br>
 <img src="https://img.shields.io/badge/merged-2ea44f?style=flat-square" alt="merged" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30918">#30918</a> [deliver] let sync_screenshots retry a screenshot whose upload failed<br>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30941">#30941</a> [trainer] report the result of each test plan configuration<br>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30931">#30931</a> [commit_version_bump] accept a project whose path has non-ASCII characters<br>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/fastlane/fastlane/pull/30924">#30924</a> [snapshot] warn when booting the simulator or changing its status bar fails
 </td>
@@ -163,6 +164,7 @@ An element card duel in a night temple, fought by karate animals.<br><br>
 <td valign="top"><img src="https://github.com/apache.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/apache/skywalking-python"><b>apache/skywalking-python</b></a><br>
 <sub>219 stars · 117 forks</sub></td>
 <td>
+<img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/apache/skywalking-python/pull/443">#443</a> fix: keep the asyncpg plugin from failing queries on asyncpg 0.29 and later<br>
 <img src="https://img.shields.io/badge/open-8c959f?style=flat-square" alt="open" align="top"> <a href="https://github.com/apache/skywalking-python/pull/442">#442</a> fix: keep the psycopg plugins from failing queries and losing rows
 </td>
 </tr>
